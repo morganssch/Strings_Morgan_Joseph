@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Strings_Morgan_Joseph/1.0.0": {
+        "runtime": {
+          "Strings_Morgan_Joseph.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Strings_Morgan_Joseph/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
